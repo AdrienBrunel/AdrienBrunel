@@ -1,6 +1,11 @@
 ## Adrien Brunel
 
-<!--
+[comment]: <> (https://ghstats.dev/)
+
+![GitHub Stats Card](https://ghstats.dev/api/card?username=AdrienBrunel&theme=midnight&show_ring=false&hide_title=true)
+<br>
+![Top Languages](https://ghstats.dev/api/langs?username=AdrienBrunel&theme=midnight&hide_title=true&layout=donut)
+
 
 <br>
 
@@ -8,6 +13,7 @@
 
 I am a research engineer with expertise in applied mathematics for marine ecology.
 
+<!--
 - conservation, seabirds
 - Applied mathematics
 - Current position : Research engineer
